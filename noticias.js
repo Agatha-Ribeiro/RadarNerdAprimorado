@@ -39,11 +39,11 @@ const FEEDS = {
 
 // Nome da aba para o botão "Voltar"
 const ABAS = {
-    inicio: { nome: "Início", arquivo: "INDEX.HTML" },
-    musica: { nome: "Música", arquivo: "MUSICA.HTML" },
-    mundo: { nome: "Notícias do Mundo", arquivo: "NOTICIASMUNDO.HTML" },
-    cinema: { nome: "Cinema e TV", arquivo: "CINEMAeTV.HTML" },
-    esportes: { nome: "Esportes", arquivo: "ESPORTES.HTML" }
+    inicio: { nome: "Início", arquivo: "index.html" },
+    musica: { nome: "Música", arquivo: "musica.html" },
+    mundo: { nome: "Notícias do Mundo", arquivo: "noticiasmundo.html" },
+    cinema: { nome: "Cinema e TV", arquivo: "cinematv.html" },
+    esportes: { nome: "Esportes", arquivo: "esportes.html" }
 };
 
 
@@ -97,7 +97,7 @@ function criarCard(item, nomeFonte, paginaOrigem) {
 
     const a = document.createElement("a");
     a.className = "card";
-    a.href = "./NOTICIA.HTML";
+    a.href = "./noticia.html";
     a.addEventListener("click", function () { guardarNoticia(noticia); });
     a.addEventListener("auxclick", function () { guardarNoticia(noticia); });
 
@@ -273,7 +273,7 @@ function mostrarNoticia(caixa) {
 
 document.addEventListener("DOMContentLoaded", function () {
     const main = document.querySelector("main[data-pagina]");
-    if (!main) return; // Sobre e Contato não têm notícias
+    if (!main) return; 
 
     const pagina = main.getAttribute("data-pagina");
     const caixa = document.getElementById("noticias");
