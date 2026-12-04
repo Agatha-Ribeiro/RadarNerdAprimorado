@@ -18,7 +18,7 @@ a {
     color: inherit;
 }
 
-/* ===== Cabeçalho ===== */
+/* Cabeçalho */
 header {
     background-color: #1e88e5;
     color: #ffffff;
@@ -66,7 +66,6 @@ header nav ul li a:hover,
     background-color: rgba(255, 255, 255, 0.25);
 }
 
-/* ===== Conteúdo ===== */
 main {
     max-width: 1200px;
     margin: 0 auto;
@@ -111,7 +110,6 @@ main {
     text-decoration: underline;
 }
 
-/* ===== Cards ===== */
 .grid-noticias {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -187,7 +185,7 @@ main {
     text-decoration: underline;
 }
 
-/* ===== Página da notícia ===== */
+/*Página da notícia */
 .artigo {
     max-width: 800px;
     margin: 0 auto;
@@ -261,29 +259,6 @@ main {
     background-color: #cfe4fb;
 }
 
-/* ===== Atalhos, Sobre e Contato ===== */
-.atalhos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-    margin-bottom: 32px;
-}
-
-.atalho {
-    background-color: #1e88e5;
-    color: #ffffff;
-    font-family: 'Carter One', cursive;
-    font-size: 20px;
-    text-align: center;
-    padding: 24px 12px;
-    border-radius: 12px;
-    transition: transform 0.2s;
-}
-
-.atalho:hover {
-    transform: translateY(-4px);
-    background-color: #0b2a5b;
-}
 
 .texto-simples {
     background-color: #ffffff;
@@ -332,7 +307,7 @@ button:hover {
     background-color: #0b2a5b;
 }
 
-/* ===== Rodapé ===== */
+/* Rodapé */
 footer {
     background-color: #0b2a5b;
     color: #ffffff;
